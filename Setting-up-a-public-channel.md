@@ -14,7 +14,9 @@ You're almost finished! The channel has been created, but before you get it work
 * Select 'Admins'
 * Click on 'Add Admin'
 * Search for @treasurehuntbot and set him as an Admin - make sure the following voices are selected:
-* * Change Channel Info
-* * Post Messages
-* * Edit Messages
-* * Delete Messages
+    * Change Channel Info
+    * Post Messages
+    * Edit Messages
+    * Delete Messages
+
+Now that the bot is admin of your Channel, you are ready to go!
