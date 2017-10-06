@@ -7,3 +7,9 @@ The Code Hunting Games use CodyRoby as a platform for the coding puzzles that th
 ![CodyRoby board and optional obstacles](http://codemooc.org/wp-content/uploads/2016/08/board-212x300.png)
 
 An example of the game board. Underneath it, a set of obstacles that might be placed on the board to make the puzzles more challenging.
+
+### The commands
+We have 3 main commands, like stated above: go forward, turn left, turn right.
+* Go Forward: Roby will move forward, in the direction that he is currently looking towards, by one square. If Roby needs to move forward, say 3 steps, then you will have to give him 3 'go forward' commands.
+* Turn Left: Roby will turn to his left, but will still be on the exact same square as he was before! He only rotates on himself to look in a different direction, he will not change the square that he is on.
+* Turn Right: exactly the same as turn left, but he turns to the right instead.
