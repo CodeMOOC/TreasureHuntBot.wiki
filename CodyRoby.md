@@ -30,5 +30,4 @@ Since Telegram will recognize a text input given by the user, we will abbreviate
 * turn right: r
 
 As an example, lets say we have to move Roby forward 3 steps, turn left, go forward, turn right, go forward.  
-The command sequence to move Roby will be the following:  
-ffflfrf
+The command sequence to move Roby will be the following: ffflfrf
