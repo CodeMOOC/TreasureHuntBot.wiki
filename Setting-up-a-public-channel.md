@@ -1,22 +1,27 @@
-To create a public channel on Telegram you need to follow these steps:
-* Open Telegram
-* Go to the 'New Message' section
-* Click on 'New Channel' - the menu voice that has a megaphone icon
-* On this new screen, click on 'Create Channel'
-* Choose your channel name and note it down somewhere (so you can tell your players how to find the channel), add an icon and an optional desription
-* In the next section, set your channel to 'Public' so that anyone can find your channel. If you set it to private, only who has the actual channel link can access it!
-* After that, you can choose to add some of your contacts to the channel before making it public.
+## Channel creation
 
-You're almost finished! The channel has been created, but before you get it working you need to do one last thing: the treasure hunt bot needs to be an admin of your Channel. To do this you need to:
-* Open your Channel
-* Click on the Channel name to open the channel menu
-* Click on info
-* Select 'Admins'
-* Click on 'Add Admin'
-* Search for @treasurehuntbot and set him as an Admin - make sure the following voices are selected:
-    * Change Channel Info
-    * Post Messages
-    * Edit Messages
-    * Delete Messages
+To create a public channel on Telegram you need to follow these steps:
+1. Open Telegram.
+2. Go to the “New Message” section on iOS or open the side drawer on Android.
+3. Click on “New Channel”, the menu entry with a megaphone icon.
+4. On the next screen, click on “Create Channel”.
+5. Choose your channel name and note it down somewhere (so you can tell your players how to find the channel). You may also add an icon and an optional description. (You can always change these information later on.)
+6. In the next section, set your channel to “Public” so that anyone can find your channel. Then, choose your channel’s “nickname”, which will be part of the final *link* to the channel. Note down the link, you will need it.
+7. After that, you can choose to add some of your contacts to the channel before making it public.
+8. Done!
+
+## Channel configuration
+
+The *Code Hunting Games* bot must have access to your Telegram channel in order to write updates and send selfies.
+To do so, open the channel and tap on the channel menu.
+You’ll find the option to add *Administrators* in the channel management options: just search for `@treasurehuntbot` and add it.
+
+In the GIF below you’ll see the process on Android.
+
+![Adding an administrator to your public channel](http://codehunting.games/assets/images/channel-administrator-add.gif)
+
+## Add the channel to your game
+
+
 
 Now that the bot is admin of your Channel, you are ready to go!
