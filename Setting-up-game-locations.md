@@ -18,9 +18,7 @@ The order of locations (except for starting and ending ones) is randomly picked 
 
 All kinds of locations are registered through a conversation with the bot, during the game creation phase.
 
-Starting and ending locations only require the geographical position, which *must* be specified using the “location sharing” feature in Telegram, as shown in the picture below.
-
-![Location sharing in Telegram](http://codehunting.games/assets/images/share-location.gif)
+Starting and ending locations only require the geographical position, which *must* be specified using the “location sharing” feature in Telegram, as shown in [this animation](https://codehunting.games/assets/images/share-location.gif).
 
 Each intermediate location is comprised of a geographical position (also shared using the method above) and a textual description of the location, which is used to better identify it for administrators.
 These textual descriptions are used by the bot and the administrators, but they are not accessible for players.
